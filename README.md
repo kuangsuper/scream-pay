@@ -6,19 +6,9 @@
 
 - `screamPay聚合支付,一个强大到让你尖叫的聚合支付系统` screamPay聚合支付使用Java开发，采用spring-boot、spring-cloud架构，已接入环讯、九派、杉德等主流支付渠道，可直接用于生产环境。
 
-> [screamPay官网：]开发中
 
-> [screamPay开发社区：]开发中
 
-> [screamPay demo系统：] https://github.com/star-ruijie/screamPayDemo
-
-> [screamPay支付体验：]  http://screampaydemo.1goldedu.cn/ScreamPayDemo/jsp/pay.jsp
-
-> [screamPay运营平台演示：]  http://screampay.1goldedu.cn  (只开放商户登录) 用户名／密码   JFSH4409/123456  可以查看测试的订单
-
-> [screamPay商户对接API文档：] https://github.com/star-ruijie/screamPay/blob/master/screamPay_API.docx 
-
-> [screamPay使用手册：]  https://github.com/star-ruijie/screamPay/blob/master/user_guide.docx
+> [screamPay运营平台演示：](只开放商户登录) 用户名／密码   JFSH4409/123456  可以查看测试的订单
 
 ### 版本更新
 ***
@@ -194,9 +184,3 @@ redisson:
 |JDK | 1.8 | spring boot 对低版支持没有测过
 |Redis| 4.0.10 | 
 |MySQL | 5.7.17 |
-
-### 关于作者
-***
-姓名：龚丁禧
-
-[龚丁禧个人主页](http://gongdingxi.cn "龚丁禧个人主页")
